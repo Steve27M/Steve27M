@@ -7,23 +7,35 @@ clean data models, and the dashboards that make them useful.
 
 ---
 
-### 🔭 Featured project — [Manufacturing PDF → Warehouse](https://github.com/Steve27M/manufacturing-pdf-etl)
-A production-grade **medallion ELT** (Dagster · dbt · DuckDB) that turns daily PDF production reports into a
-tested **bronze / silver / gold** warehouse with a **Kimball star schema**, surfaced in an interactive dashboard.
-Append-only lineage, a quarantine for bad rows, source-freshness & relationship tests, and architecture
-"fitness functions."
+## 🚀 Projects
 
-▶️ **[Live dashboard](https://steve27m.github.io/manufacturing-pdf-etl/dashboard/)**  ·  **[Code & case study](https://github.com/Steve27M/manufacturing-pdf-etl#readme)**
+**[Manufacturing PDF → Warehouse](https://github.com/Steve27M/manufacturing-pdf-etl)** — *medallion ELT · Dagster · dbt · DuckDB*
+Daily PDF production reports → a tested **bronze / silver / gold** warehouse with a **Kimball star schema**,
+surfaced in an interactive dashboard. Append-only lineage, bad-row quarantine, source-freshness &
+relationship tests, and architecture "fitness functions."
+▶️ **[Live dashboard](https://steve27m.github.io/manufacturing-pdf-etl/dashboard/)** · **[Code & case study](https://github.com/Steve27M/manufacturing-pdf-etl#readme)**
+
+**[Live Flight Telemetry → Warehouse](https://github.com/Steve27M/opensky-flight-pipeline)** — *real-data **API ingestion** · DuckDB · dbt star*
+Ingests **live aircraft ADS-B telemetry** from the OpenSky Network API into a medallion + Kimball star and
+maps live air traffic. Incremental polling, rate-limit & retry handling, immutable landing with lineage —
+on a real, moving source (bounded & attributed per OpenSky's terms).
+**[Code & dashboard](https://github.com/Steve27M/opensky-flight-pipeline#readme)**
+
+**[MIT Applied Data Science — Portfolio](https://github.com/Steve27M/mit-applied-data-science)** — *ML · deep learning · recsys · network analysis*
+31 projects from the **MIT Applied Data Science Program** (MIT IDSS), each with a write-up, a methodology
+diagram, and the resulting visualizations.
+🌐 **[Live site](https://steve27m.github.io/mit-applied-data-science/)** · **[Code](https://github.com/Steve27M/mit-applied-data-science)**
 
 ---
 
 ### 🛠️ Stack
-`Python` · `SQL` · **dbt** · **Dagster** · **DuckDB** · dimensional modeling (Kimball) · data quality & testing · Power BI
+`Python` · `SQL` · **dbt** · **Dagster** · **DuckDB** · **API ingestion** · dimensional modeling (Kimball) ·
+data quality & testing · Plotly · Power BI
 
 ### 📚 Currently
-- Building toward a multi-cloud, cost-aware portfolio (BigQuery · AWS)
+- Building an **API & IoT** project series — real data, "living" pipelines; next up: an IoT / streaming build
 - **AWS Cloud Practitioner** + **AWS Data Engineer – Associate** (in progress)
-- 🎓 MIT Applied Data Science Program
+- 🎓 **MIT Applied Data Science Program** (completed)
 
 ---
 
